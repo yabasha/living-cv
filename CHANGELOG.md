@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+- Added a skills index covering work since 2005, with a page for each skill and links from the CV to the roles and projects where I developed it.
+
 ## [1.2.0] - 2026-11-27
 
 - Aligned the EJADA tenure and role sequence with the published CV, removed unverified transition months, and added sourced dates and titles to early-career roles.
