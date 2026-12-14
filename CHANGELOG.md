@@ -2,6 +2,9 @@
 
 ## [Unreleased]
 
+- Added an interactive Arabic speech example and a [case study](case-studies/arabic-speech.md) showing how one space counted as two word errors.
+- Added a [bilingual refund example](how-i-work.md#two-questions-about-a-refund) to show how I'd test an assistant's access limits.
+- Updated the EJADA timeline to 2022–2026.
 - Added a skills index covering work since 2005, with a page for each skill and links from the CV to the roles and projects where I developed it.
 
 ## [1.2.0] - 2026-11-27

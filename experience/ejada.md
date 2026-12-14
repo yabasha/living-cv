@@ -1,6 +1,6 @@
 # EJADA
 
-**Banking and enterprise software · 2022–present**
+**Banking and enterprise software · 2022–2026**
 
 [Experience index](README.md) · [Professional references](references.md)
 

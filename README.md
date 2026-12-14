@@ -1,25 +1,34 @@
 # Bashar Ayyash | AI Systems Architect & Tech Lead
 
-I build production AI systems for regulated industries and ship full-stack web and mobile products with Laravel, Next.js, and React Native.
+I build production AI systems for regulated industries and lead web and mobile teams. Before I trust an AI score, I want to see what counted as a mistake.
 
 <img src="assets/bashar-ayyash-avatar.svg" alt="Portrait of Bashar Ayyash" width="160" height="160" align="right">
 
 **Amman, Jordan · Yabasha on GitHub**
 
-I started building software professionally in 2005. At EJADA I led banking web and mobile delivery. Before that, I built humanitarian data platforms and led a team working on research reporting and geospatial software. My AI work focuses on Arabic and English retrieval, evaluation design, and deciding what an AI system can do before a person needs to step in.
+I've been building software since 2005. At iMMAP I worked on humanitarian data and maps. At EJADA I led web and mobile delivery for banking teams. My AI work focuses on Arabic and English retrieval, evaluation harnesses, and the decisions that need a human reviewer.
 
-[![Visit Bashar’s portfolio](https://img.shields.io/badge/Portfolio-1f4d78)](https://yabasha.dev/)
-[![View Bashar’s LinkedIn profile](https://img.shields.io/badge/LinkedIn-1f4d78)](https://www.linkedin.com/in/yabasha/)
-[![Contact Bashar](https://img.shields.io/badge/Contact-1f4d78)](https://yabasha.dev/contact)
+[![Visit Bashar’s portfolio](https://img.shields.io/badge/Portfolio-1f4d78)](https://yabasha.dev/) [![View Bashar’s LinkedIn profile](https://img.shields.io/badge/LinkedIn-1f4d78)](https://www.linkedin.com/in/yabasha/) [![Contact Bashar](https://img.shields.io/badge/Contact-1f4d78)](https://yabasha.dev/contact)
 
 [Experience](experience/README.md) · [Case studies](case-studies/README.md) · [Skills](#skills) · [How I work](how-i-work.md) · [Releases](https://github.com/yabasha/living-cv/releases) · [GitHub profile](https://github.com/yabasha)
 
 ## Selected work
 
-- **Banking and mobile delivery.** I led the squad that shipped a marketplace inside a React Native digital wallet, coordinating the mobile app and its commerce integration. [EJADA role and projects](experience/ejada.md)
-- **AI for regulated workflows.** I worked on bilingual retrieval and agent architecture. My banking write-up explains what goes behind a Laravel queue, what evidence reviewers need, and why people retain release and compliance decisions. [Banking AI case study](case-studies/banking-ai.md)
-- **AI in my own product.** I built the queued Laravel job that fills missing SEO fields for my Next.js portfolio. It preserves existing field values and falls back to the article text when a model response fails. [Portfolio AI case study](case-studies/portfolio-ai.md)
-- **Humanitarian and research data.** I built commodity-price reporting tools for the Syria response and led a five-person iMMAP team contributing to CGIAR's research platform and land-management GIS. [iMMAP role and projects](experience/immap.md)
+I built a [Python evaluator for Arabic speech recognition](case-studies/arabic-speech.md) that compares spelling rules and reports scores by dialect.
+
+<details>
+<summary>How many errors can one space cause in a transcript?</summary>
+
+Two, in my Arabic demo. One transcript spells WhatsApp as **الواتساب**. The other spells it **الواتس اب**. The word scorer counts a substitution and an insertion. The character scorer ignores spaces and sees a perfect match.
+
+[See how I traced both errors to one space](case-studies/arabic-speech.md).
+
+</details>
+
+- [Banking AI](case-studies/banking-ai.md). I contributed to bilingual retrieval architecture and advised on what evidence an agent should show a reviewer before a mobile release.
+- [Digital wallet](experience/ejada.md#mobile-marketplace-delivery). I led the squad that shipped a marketplace inside a React Native wallet and coordinated the integration with a commerce platform.
+- [AI-assisted publishing](case-studies/portfolio-ai.md). I built a Laravel job that fills missing search metadata for my Next.js portfolio. It leaves my edits alone and falls back to the article text if the model fails.
+- [Humanitarian data and maps](experience/immap.md). I built tools to track commodity prices for the Syria response and led a five-person team working on CGIAR's research platform and land management maps.
 
 ## Published technical work
 
@@ -28,7 +37,7 @@ I started building software professionally in 2005. At EJADA I led banking web a
 
 ## How I work
 
-I start with one workflow the team can prove end to end. Before choosing a model, I ask what evidence a reviewer needs, which actions need approval, and how we'll catch a regression. I build a small working slice and review it with the people who will use or run it. [Read how I scope, test, and ship](how-i-work.md).
+"How long do refunds take?" and "Where's my refund?" sound close. A policy document can answer only one of them. [Here's how I'd test both questions in Arabic and English](how-i-work.md#two-questions-about-a-refund).
 
 ## Stack
 

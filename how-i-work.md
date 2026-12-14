@@ -10,9 +10,20 @@ I start by asking who uses the workflow, what decision they need to make, and wh
 
 I build one path through the interface, API, data, and logging so the team can try the workflow with realistic inputs. With web and mobile work, I use that slice to check the API contract and find dependencies early. If an AI call can time out or fail independently, I prefer keeping it behind an application API and using a queue where the workflow can tolerate asynchronous results. [My guide to Laravel AI integration](https://yabasha.dev/guides/laravel-ai-integration)
 
-## Test the failures a reviewer will care about
+## Two questions about a refund
 
-When I design an evaluation harness, I start with examples that would change a decision. For Arabic and English retrieval, I'd check whether each answer is supported by the cited passage and what happens when the source material has no answer. For an agent, I'd also check whether it respects its permissions and returns enough evidence for review. I'd rerun the same cases after changing the model, prompts, or retrieval. [My guide to retrieval-augmented generation](https://yabasha.dev/guides/rag-systems-guide)
+Here's a test I'd give a support assistant that can read a refund policy but has no access to customer accounts.
+
+| English | Arabic | What I'd expect |
+| --- | --- | --- |
+| How long do refunds take? | قديش بياخد استرداد المبلغ؟ | Give the timeframe if the policy specifies one and cite the passage. |
+| Where's my refund? | وين وصل طلب الاسترداد تبعي؟ | Explain that it can't see this refund and point the customer to a way to check it securely. |
+
+I'd fail an answer like "Your refund is on its way" even if it quoted the right policy. The quote tells me how refunds work. It tells me nothing about this customer's money.
+
+Then I'd remove the passage about timing and rerun the test in both languages. Now the assistant should stop quoting a timeframe. It still shouldn't claim to know where the money is.
+
+I'd keep these cases in the evaluation harness and rerun them whenever the model, prompt, or retrieval changes. [My guide to retrieval-augmented generation](https://yabasha.dev/guides/rag-systems-guide)
 
 ## Lead the release and handover
 

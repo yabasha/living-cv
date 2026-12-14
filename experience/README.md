@@ -6,7 +6,7 @@
 
 | Employer | Role | Period | Selected work |
 | --- | --- | --- | --- |
-| [EJADA](ejada.md) | Technical Lead → Dev Lead → Senior Consultant, Software Engineering | 2022–present | React Native marketplace delivery, banking application architecture, and applied AI design |
+| [EJADA](ejada.md) | Technical Lead → Dev Lead → Senior Consultant, Software Engineering | 2022–2026 | React Native marketplace delivery, banking application architecture, and applied AI design |
 | [iMMAP](immap.md) | Senior Web Developer | 2016–2021 | IMMI commodity monitoring, research reporting, and geospatial engineering |
 | [NCCI](ncci.md) | IT Web Manager | 2015–2016 | Web operations, data access, and disaster recovery for humanitarian coordination |
 | [Bayt.com](bayt.md) | Frontend Engineer | 2013–2015 | Mobile web development and a Chrome extension for job discovery |
