@@ -2,10 +2,12 @@
 
 ## [Unreleased]
 
-- Added an interactive Arabic speech example and a [case study](case-studies/arabic-speech.md) showing how one space counted as two word errors.
-- Added a [bilingual refund example](how-i-work.md#two-questions-about-a-refund) to show how I'd test an assistant's access limits.
-- Updated the EJADA timeline to 2022–2026.
-- Added a skills index covering work since 2005, with a page for each skill and links from the CV to the roles and projects where I developed it.
+## [1.3.0] - 2026-12-14
+
+- Added a [career skills index](skills/README.md) with 153 skill pages across 13 areas. The pages trace where I learned and used those skills in roles and projects since 2005.
+- Added an [interactive question](README.md#selected-work) and an [Arabic speech evaluation case study](case-studies/arabic-speech.md) showing how one space in the Arabic spelling of WhatsApp counted as two word errors.
+- Added [two refund questions in Arabic and English](how-i-work.md#two-questions-about-a-refund) to show how I'd test what an assistant can answer with a policy document and no account access.
+- Updated the [EJADA timeline](experience/ejada.md) to 2022–2026.
 
 ## [1.2.0] - 2026-11-27
 
